@@ -1,0 +1,6 @@
+{
+  "identifier": "main-capability",
+  "description": "Core capability for the overlay and settings windows.",
+  "windows": ["main", "settings"],
+  "permissions": ["core:default"]
+}

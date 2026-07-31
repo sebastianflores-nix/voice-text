@@ -1,0 +1,25 @@
+.DS_Store
+.venv/
+node_modules/
+dist/
+src-tauri/target/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Python caches and local model artifacts
+__pycache__/
+*.py[cod]
+.cache/
+models/
+
+# Editor and local tooling state
+.idea/
+.vscode/
+*.log
+
